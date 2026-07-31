@@ -1,0 +1,11 @@
+{
+  "name": "خطوة",
+  "description": "Plateforme numérique tunisienne favorisant le patrimoine écologique ancestral, la conversion de points en billets culturels et l'éco-marketplace.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

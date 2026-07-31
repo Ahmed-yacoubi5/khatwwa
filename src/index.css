@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@utility font-kufi {
+  font-family: 'Noto Kufi Arabic', 'Reem Kufi', system-ui, -apple-system, sans-serif;
+}
+
+.font-kufi {
+  font-family: 'Noto Kufi Arabic', 'Reem Kufi', system-ui, -apple-system, sans-serif;
+}
+
+@utility font-reem-kufi {
+  font-family: 'Reem Kufi', sans-serif;
+}
+
+.font-reem-kufi {
+  font-family: 'Reem Kufi', sans-serif;
+}
